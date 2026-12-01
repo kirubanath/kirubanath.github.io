@@ -569,6 +569,7 @@ body{font-size:1.0625rem}
 /* alignment: things that sit side by side start and end on the same lines */
 .unit{margin-bottom:40px}
 .stop-sub:has(+.fork){margin-bottom:4px}
+.fork-next{margin-top:34px}
 #production{padding-bottom:46px}
 .fork>.col>.card:not(.pommy):not(.pcard){display:flex;flex-direction:column;align-items:flex-start}
 .fork>.col>.card:not(.pommy):not(.pcard)>*{max-width:100%}
@@ -913,6 +914,30 @@ details.fold[open]::details-content,details.twig[open]::details-content,.faq det
 
         <div class="fork">
           <div class="col">
+            <article class="card reveal">
+              <div class="tags"><span class="tag sun">Open source</span><span class="tag">Agents</span></div>
+              <h4>One setup, every coding agent</h4>
+              <p>Claude, Codex, Cursor and Gemini all share one home folder: my rules, my habits and 111 lessons learned the hard way. Switch tools and nothing gets forgotten.</p>
+              <p><a class="more" href="https://github.com/kirubanath/portable-agent-setup" rel="noopener">Borrow the setup →</a></p>
+              <details class="fold"><summary>More about the setup</summary>
+                <p>Big jobs run like a small team: one agent plans, others build, and one checks the work.</p>
+                <p>When an agent's memory fills up, it writes notes and hands over to a fresh one.</p>
+                <p>Agents can't push code on their own. They get a polite REFUSED.</p>
+              </details>
+            </article>
+          </div>
+          <div class="col">
+            <article class="card reveal">
+              <div class="tags"><span class="tag sun">Open source</span><span class="tag">Agents</span></div>
+              <h4>Five agents that run my job search</h4>
+              <p>They read the job sites, draft the letters and keep score in a spreadsheet. They are not allowed to click Apply. A person does that part, and the person is me.</p>
+              <p><a class="more" href="https://github.com/kirubanath/job-search-agents" rel="noopener">See how it works →</a></p>
+            </article>
+          </div>
+        </div>
+
+        <div class="fork fork-next">
+          <div class="col">
             <article class="card pommy reveal">
               <button class="pic" id="pommyPic" type="button" aria-label="Call Pommy"><img src="https://raw.githubusercontent.com/kirubanath/Pommy-public/main/docs/assets/pommy.png" alt="" onerror="this.replaceWith(document.createTextNode('🍅'))"></button>
               <div>
@@ -935,28 +960,6 @@ details.fold[open]::details-content,details.twig[open]::details-content,.faq det
               <p class="aside">An AI agent drafted it under my direction. It was not allowed to invent a single fact about me.</p>
               <p><a class="more" href="https://github.com/kirubanath/kirubanath.github.io" rel="noopener">Read the source →</a></p>
               <p class="meta" id="weight" hidden></p>
-            </article>
-          </div>
-          <div class="col wide">
-            <article class="card reveal">
-              <div class="tags"><span class="tag sun">Open source</span><span class="tag">Agents</span><span class="tag">CLI</span></div>
-              <h4>One setup for every coding agent I use</h4>
-              <p>Claude Code, Codex, Cursor and Gemini CLI all read the same home folder: one set of working rules, 111 lessons learned the hard way, and 56 skills. A new tool no longer has to learn my habits from scratch.</p>
-              <p class="aside">Big jobs run like a small team. One chat plans, one runs the plan, leads split each phase, workers write the code, and a checker audits the result without reading the chat. When a chat's memory fills up, it writes down where it was and hands over to a fresh one.</p>
-              <p><a class="more" href="https://github.com/kirubanath/portable-agent-setup" rel="noopener">Borrow the setup →</a></p>
-              <details class="fold"><summary>More about the setup</summary>
-                <p>One table decides which model plays which role, so moving the workers from one vendor to another is a one-line change.</p>
-                <p>Inside an agent's shell, git push and docker system prune answer with REFUSED. The kit's doctor runs ten health checks and passes only when all ten do.</p>
-                <p>Every instruction file passes a Simplified Technical English linter, so each rule has one plain meaning.</p>
-              </details>
-            </article>
-          </div>
-          <div class="col wide">
-            <article class="card reveal">
-              <div class="tags"><span class="tag sun">Open source</span><span class="tag">Agents</span></div>
-              <h4>Five agents that run my job search</h4>
-              <p>They read the job sites, draft the letters and keep score in a spreadsheet. They are not allowed to click Apply. A person does that part, and the person is me.</p>
-              <p><a class="more" href="https://github.com/kirubanath/job-search-agents" rel="noopener">See how it works →</a></p>
             </article>
           </div>
         </div>
