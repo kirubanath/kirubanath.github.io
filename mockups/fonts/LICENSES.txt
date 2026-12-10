@@ -1,0 +1,8 @@
+Fonts in this folder are used by the first-screen mockups only. All are under the SIL Open Font License, Version 1.1 (https://openfontlicense.org).
+
+- Schibsted Grotesk (schibsted-grotesk.woff2, latin subset, variable weight). Source: the @fontsource-variable/schibsted-grotesk package, version 5.3.1. Copyright 2023 The Schibsted-Grotesk Project Authors (https://github.com/schibsted/schibsted-grotesk)
+- IBM Plex Sans (plex-400.woff2, plex-600.woff2, latin subset). Source: the @fontsource/ibm-plex-sans package, version 5.3.1. Copyright 2019 IBM Corp. All rights reserved.
+- Newsreader (newsreader.woff2). Copied from fonts/newsreader.woff2 on this branch. Copyright 2020 The Newsreader Project Authors (http://github.com/productiontype/Newsreader)
+- Bricolage Grotesque (bricolage.woff2). Copied from fonts/bricolage.woff2 on the main branch. Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)
+
+The full licence text is in fonts/LICENSES.txt at the root of this repository.

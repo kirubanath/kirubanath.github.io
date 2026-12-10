@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mockup 1: white and sharp</title>
+<style>
+@font-face { font-family: "Schibsted Grotesk"; src: url("fonts/schibsted-grotesk.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+:root {
+  /* Mockup 1. White page, one grotesk, green only where a visitor can act. Text on the left, proofs as a ruled list on the right. */
+  --paper: #ffffff; --ink: #14171a; --ink-2: #4a5158; --rule: #d9dde1; --accent: #0b5d3b; --accent-2: #08482e;
+  --font: "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; overflow-x: clip; }
+body { background: var(--paper); color: var(--ink); font-family: var(--font); font-size: 17px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 48px; }
+.top { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 28px 0 0; }
+.name { font-weight: 700; font-size: 18px; letter-spacing: -0.01em; text-decoration: none; }
+.name span { font-weight: 400; color: var(--ink-2); }
+.top nav { display: flex; gap: 28px; font-size: 16px; }
+.top nav a { text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 5px; text-decoration-thickness: 2px; }
+.top nav a:hover { text-decoration-color: var(--accent); }
+.hero { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 72px; align-items: end; padding: 0 0 88px; min-height: calc(100vh - 56px); align-content: end; }
+h1 { margin: 0; font-size: clamp(2.25rem, 5.2vw, 4.5rem); line-height: 1.02; letter-spacing: -0.035em; font-weight: 800; text-wrap: balance; }
+.sub { margin: 28px 0 0; max-width: 34ch; font-size: 21px; line-height: 1.4; color: var(--ink-2); }
+.act { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 40px; }
+.btn { display: inline-flex; align-items: center; min-height: 54px; padding: 0 28px; background: var(--accent); color: #fff; font-weight: 700; font-size: 18px; text-decoration: none; border-radius: 6px; }
+.btn:hover { background: var(--accent-2); }
+.btn:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.addr { color: var(--ink-2); font-size: 16px; overflow-wrap: anywhere; }
+.proofs { margin: 0; padding: 0; list-style: none; }
+.proofs li { border-top: 2px solid var(--ink); padding: 18px 0 26px; }
+.proofs li:last-child { padding-bottom: 0; }
+.proofs a { display: block; text-decoration: none; }
+.proofs strong { display: block; font-size: 23px; line-height: 1.2; letter-spacing: -0.015em; font-weight: 700; }
+.proofs a > span { display: block; margin-top: 6px; font-size: 16px; line-height: 1.45; color: var(--ink-2); max-width: 40ch; }
+.proofs a:hover strong { color: var(--accent); }
+@media (max-width: 900px) {
+  .wrap { padding: 0 20px; }
+  .top { padding-top: 18px; }
+  .top nav { gap: 14px; font-size: 14px; }
+  .name { white-space: nowrap; font-size: 17px; }
+  .top { flex-wrap: wrap; row-gap: 6px; }
+  .name span { display: none; }
+  .hero { grid-template-columns: minmax(0, 1fr); gap: 36px; padding: 40px 0 40px; align-items: start; min-height: 0; }
+  .sub { font-size: 18px; margin-top: 18px; }
+  .act { margin-top: 24px; }
+  .proofs strong { font-size: 20px; }
+  .proofs li { padding: 14px 0 18px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="name" href="#">Kirubananth Sankar<span>, AI engineer, Hyderabad</span></a>
+    <nav aria-label="Profiles">
+      <a href="https://www.linkedin.com/in/kirubananth-sankar/">LinkedIn</a>
+      <a href="https://github.com/kirubanath">GitHub</a>
+      <a href="https://scholar.google.com/citations?hl=en&amp;user=ZL0v87wAAAAJ">Scholar</a>
+    </nav>
+  </header>
+  <main class="hero">
+    <div>
+      <h1>I build AI systems that work when nobody is watching.</h1>
+      <p class="sub">IIT Roorkee, then three years of AI research at Fractal, then production at Mirian AI.</p>
+      <div class="act">
+        <a class="btn" href="mailto:sankarkirubananth@gmail.com">Email me</a>
+        <span class="addr">sankarkirubananth@gmail.com</span>
+      </div>
+    </div>
+    <ul class="proofs">
+      <li><a href="#"><strong>Ranked first on OpenAI's <span style="white-space:nowrap">MLE-Bench</span></strong><span>PiEvolve, a multi-agent system I built at Fractal. First when we submitted it, in January 2026.</span></a></li>
+      <li><a href="#"><strong>Published at AutoML 2025</strong><span>PiML: LLM agents that solve a machine learning task the way a practitioner does. Co-author.</span></a></li>
+      <li><a href="#"><strong>Live with its first client within eight weeks</strong><span>An accounts receivable system at Mirian AI. I was the only engineer on it.</span></a></li>
+    </ul>
+  </main>
+</div>
+</body>
+</html>
